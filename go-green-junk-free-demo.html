@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Go Green Junk Free | Junk Removal &amp; Demolition in Los Angeles County</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#12401C;
+  --forest-2:#1B5E20;
+  --leaf:#57A430;
+  --leaf-dark:#3F8221;
+  --leaf-tint:#EDF5E7;
+  --ink:#0E2312;
+  --body:#405142;
+  --mist:#F4F8F1;
+  --line:#E1EADD;
+  --white:#fff;
+  --shadow:0 18px 44px rgba(18,64,28,.13);
+  --shadow-sm:0 8px 22px rgba(18,64,28,.09);
+  --r:16px;
+  --display:'Outfit',ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --text:'Inter',ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--text);color:#3E4F41;background:var(--white);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--display);color:var(--ink);margin:0 0 .5em;line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:700}
+h2{font-size:clamp(2rem,4vw,3.1rem);font-weight:700}
+h3{font-size:clamp(1.25rem,2vw,1.6rem);font-weight:700}
+p{margin:0 0 1.1em}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:var(--display);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--leaf-dark)}
+
+/* ---------- photo slots (swap for real images in Claude Code) ---------- */
+.slot{position:relative;background:linear-gradient(135deg,#DDE9D6,#C7DCBB);border-radius:var(--r);overflow:hidden;display:flex;align-items:center;justify-content:center;min-height:220px}
+.slot::after{content:attr(data-label);font-family:var(--display);font-weight:600;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#5C7A55;padding:8px 14px;border:1px dashed #8FAE86;border-radius:100px;background:rgba(255,255,255,.55)}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--display);font-weight:600;font-size:1rem;padding:16px 30px;border-radius:8px;border:0;cursor:pointer;text-decoration:none;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.btn-primary{background:var(--leaf);color:#fff;box-shadow:0 10px 24px rgba(87,164,48,.32)}
+.btn-primary:hover{background:var(--leaf-dark);transform:translateY(-2px)}
+.btn-outline{background:#fff;color:var(--leaf-dark);border:2px solid var(--leaf)}
+.btn-outline:hover{background:var(--leaf-tint);transform:translateY(-2px)}
+.btn-ghost-light{background:rgba(255,255,255,.12);color:#fff;border:2px solid rgba(255,255,255,.5)}
+.btn-ghost-light:hover{background:#fff;color:var(--forest)}
+
+/* ---------- nav ---------- */
+.nav-outer{position:absolute;top:0;left:0;right:0;z-index:60;padding:0 24px}
+.nav{max-width:1180px;margin:0 auto;background:#fff;border-radius:0 0 20px 20px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 34px}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0}
+.nav a{font-family:var(--display);font-weight:500;font-size:.98rem;color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;transition:.16s}
+.nav a:hover{color:var(--leaf-dark);border-color:var(--leaf)}
+.brandmark{display:flex;flex-direction:column;align-items:center;line-height:1;text-decoration:none;padding:0 10px}
+.brandmark .bm-top{font-family:var(--display);font-weight:800;font-size:1.02rem;letter-spacing:.02em;color:var(--forest-2);white-space:nowrap}
+.brandmark .bm-sub{font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--leaf-dark);margin-top:4px}
+.bm-ring{width:34px;height:34px;margin-bottom:6px}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;padding:6px}
+.nav-toggle span{display:block;width:26px;height:2.5px;background:var(--forest-2);margin:5px 0;border-radius:2px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:760px;display:flex;align-items:center;justify-content:center;text-align:center;padding:190px 24px 210px;overflow:hidden;
+  background-image:linear-gradient(180deg,rgba(9,28,13,.72),rgba(9,28,13,.62)),linear-gradient(120deg,#2A4A2C,#0F2A14 60%,#1E3F22);background-size:cover;background-position:center}
+.hero::before{content:"";position:absolute;inset:0;opacity:.16;
+  background-image:radial-gradient(circle at 18% 30%,#8CC63F 0,transparent 42%),radial-gradient(circle at 82% 70%,#57A430 0,transparent 45%)}
+.hero::after{content:"HERO PHOTO — GREEN TRUCK ON LOCATION";position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-family:var(--display);font-size:.66rem;letter-spacing:.16em;color:rgba(255,255,255,.42);border:1px dashed rgba(255,255,255,.3);padding:6px 14px;border-radius:100px}
+.hero-in{position:relative;z-index:2;max-width:960px}
+.hero .kicker{font-family:var(--display);font-size:clamp(1.2rem,2.4vw,1.75rem);color:rgba(255,255,255,.9);font-weight:400;margin-bottom:2px}
+.hero h1{color:#fff;margin-bottom:36px}
+.hero h1 em{font-style:normal;color:#9BD35F}
+
+/* ---------- overlap cards ---------- */
+.overlap{margin-top:-118px;position:relative;z-index:20}
+.overlap-grid{display:grid;grid-template-columns:1.55fr .95fr;gap:26px;align-items:stretch}
+.help-card{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:44px 46px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+.checklist li{display:flex;gap:12px;align-items:flex-start;font-weight:500;color:var(--ink);font-size:1.02rem}
+.tick{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;margin-top:2px}
+.tick svg{width:12px;height:12px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.call-card{background:var(--leaf);color:#fff;border-radius:var(--r);padding:46px 34px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 18px 40px rgba(87,164,48,.34)}
+.call-icon{width:74px;height:74px;border-radius:50%;background:#fff;display:grid;place-items:center;margin-bottom:22px}
+.call-icon svg{width:34px;height:34px;fill:var(--leaf)}
+.call-card .num{font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,2.6vw,2.2rem);color:#fff;text-decoration:none;display:block}
+.call-card .num.small{font-size:1.15rem;font-weight:500;opacity:.92;margin-top:4px}
+.call-card p{margin:16px 0 0;font-weight:600;font-family:var(--display)}
+
+/* ---------- sections ---------- */
+section{padding:104px 0}
+.sec-mist{background:var(--mist)}
+.center{text-align:center}
+.center p.lead{max-width:830px;margin-left:auto;margin-right:auto}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+
+/* ---------- quote form ---------- */
+.quote{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.field{width:100%;background:var(--mist);border:1.5px solid transparent;border-radius:9px;padding:16px 18px;font-family:var(--text);font-size:1rem;color:var(--ink);margin-bottom:14px;transition:.16s}
+.field:focus{outline:none;border-color:var(--leaf);background:#fff;box-shadow:0 0 0 4px rgba(87,164,48,.14)}
+.consent{display:flex;gap:11px;align-items:flex-start;font-size:.84rem;color:#657367;margin:8px 0 22px;line-height:1.5}
+.consent input{margin-top:3px;accent-color:var(--leaf);width:17px;height:17px}
+.form-note{font-family:var(--display);font-weight:700;color:var(--leaf-dark);font-size:1.3rem;margin-bottom:20px}
+
+/* ---------- dark band ---------- */
+.band{position:relative;background:linear-gradient(120deg,#12331A,#0B2411);color:#fff;padding:104px 0;overflow:hidden}
+.band::before{content:"";position:absolute;inset:0;opacity:.2;background:radial-gradient(circle at 15% 25%,#57A430 0,transparent 45%),radial-gradient(circle at 85% 80%,#8CC63F 0,transparent 40%)}
+.band .wrap{position:relative;z-index:2}
+.band h2,.band h3{color:#fff}
+.band p{color:rgba(255,255,255,.82)}
+.band a.inline{color:#9BD35F;text-decoration:none;border-bottom:1px solid rgba(155,211,95,.5)}
+
+/* ---------- process cards ---------- */
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:56px}
+.pcard{position:relative;border-radius:18px;padding:52px 30px 40px;text-align:center;box-shadow:var(--shadow);background:#fff}
+.pcard.alt{background:var(--leaf);color:#fff}
+.pcard.alt h3{color:#fff}
+.pcard.alt p{color:rgba(255,255,255,.94)}
+.pcard h3{color:var(--leaf-dark);margin-bottom:10px}
+.pcard p{margin:0;font-size:1rem}
+.rings{position:absolute;left:-12px;top:34px;bottom:34px;width:24px;display:flex;flex-direction:column;justify-content:space-around}
+.ring{width:24px;height:16px;border:3px solid #C9D6C3;border-right-color:transparent;border-radius:50%;transform:rotate(-24deg)}
+.pcard.alt .ring{border-color:#0E2312;border-right-color:transparent}
+.picon{width:76px;height:76px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;margin:0 auto 20px}
+.pcard.alt .picon{background:var(--ink)}
+.picon svg{width:33px;height:33px;fill:#fff}
+.step-n{position:absolute;top:16px;right:22px;font-family:var(--display);font-weight:700;font-size:.85rem;letter-spacing:.1em;color:rgba(14,35,18,.22)}
+.pcard.alt .step-n{color:rgba(255,255,255,.5)}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.stat{border-radius:14px;padding:34px 20px;text-align:center;background:var(--leaf-tint)}
+.stat.fill{background:var(--leaf);color:#fff}
+.stat b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,4vw,3.1rem);color:var(--ink);line-height:1}
+.stat.fill b{color:#fff}
+.stat span{font-size:.95rem;color:#5C6C5F}
+.stat.fill span{color:rgba(255,255,255,.92)}
+
+/* ---------- why choose ---------- */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:52px}
+.wcard{background:#fff;border-radius:16px;padding:40px 28px;text-align:center;box-shadow:var(--shadow)}
+.wicon{width:64px;height:64px;border-radius:50%;background:var(--leaf-tint);display:grid;place-items:center;margin:0 auto 20px}
+.wicon svg{width:28px;height:28px;fill:var(--leaf)}
+.wcard h3{font-size:1.22rem;margin-bottom:10px}
+.wcard p{font-size:.97rem;margin:0}
+
+/* ---------- reviews ---------- */
+.rating{text-align:center;margin-bottom:38px}
+.rating .word{font-family:var(--display);font-weight:700;letter-spacing:.06em;font-size:1.3rem;color:var(--ink)}
+.stars{color:#F5B31B;font-size:1.7rem;letter-spacing:4px;line-height:1.4}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.review{background:var(--mist);border-radius:14px;padding:30px}
+.rev-head{display:flex;align-items:center;gap:13px;margin-bottom:14px}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:700}
+.rev-head b{font-family:var(--display);display:block;color:var(--ink);font-size:1rem}
+.rev-head span{font-size:.83rem;color:#7A8A7C}
+.review p{margin:0;font-size:.98rem;color:#4A5B4C}
+.review .stars{font-size:1.1rem;letter-spacing:2px;margin-bottom:10px}
+
+/* ---------- green pledge (signature) ---------- */
+.pledge{background:var(--white);border:2px solid var(--leaf);border-radius:22px;padding:52px;display:grid;grid-template-columns:auto 1fr auto;gap:44px;align-items:center}
+.pledge-dial{width:150px;height:150px;flex:0 0 150px}
+.pledge h2{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:10px}
+.pledge p{margin:0}
+.pledge .rule{font-family:var(--display);font-weight:700;color:var(--leaf-dark);font-size:1.05rem;max-width:210px;border-left:3px solid var(--leaf);padding-left:18px;line-height:1.4}
+
+/* ---------- footer ---------- */
+footer{background:var(--mist);padding:80px 0 0}
+.foot{display:grid;grid-template-columns:1.1fr 1fr 1fr 1.1fr;gap:44px}
+.foot h4{font-family:var(--display);font-size:1.35rem;color:var(--ink);margin-bottom:20px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.foot li a{display:flex;gap:9px;align-items:center;text-decoration:none;font-size:.97rem;color:#46574A;transition:.15s}
+.foot li a:hover{color:var(--leaf-dark)}
+.foot li a::before{content:"›";color:var(--leaf);font-weight:700}
+.socials{display:flex;gap:12px;margin-top:20px}
+.socials a{width:44px;height:44px;border-radius:50%;background:var(--leaf);display:grid;place-items:center}
+.socials svg{width:19px;height:19px;fill:#fff}
+.footbar{background:var(--leaf);color:#fff;margin-top:70px;padding:22px 0}
+.footbar .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.93rem}
+.footbar a{text-decoration:none;opacity:.92}
+.foot .slot{min-height:190px}
+.foot-note{font-size:.95rem;color:#5C6C5F}
+
+/* ---------- responsive ---------- */
+@media(max-width:1080px){
+  .nav ul{display:none}
+  .nav-toggle{display:block}
+  .nav{padding:12px 20px}
+  .overlap-grid{grid-template-columns:1fr}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .why{grid-template-columns:repeat(2,1fr)}
+  .pledge{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .pledge .rule{border-left:0;border-top:3px solid var(--leaf);padding:16px 0 0;max-width:none}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  body{font-size:16px}
+  section{padding:70px 0}
+  .hero{min-height:620px;padding:170px 20px 150px}
+  .help-card{grid-template-columns:1fr;padding:34px 26px}
+  .quote{grid-template-columns:1fr;padding:32px 24px;gap:38px}
+  .split{grid-template-columns:1fr;gap:34px}
+  .process{grid-template-columns:1fr}
+  .why,.stats,.reviews{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+  .rings{display:none}
+  .overlap{margin-top:-70px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto}}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px;border-radius:4px}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<div class="nav-outer">
+  <nav class="nav" aria-label="Main">
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#process">How It Works</a></li>
+      <li><a href="#take">What We Take</a></li>
+    </ul>
+    <a class="brandmark" href="#top" aria-label="Go Green Junk Free home">
+      <svg class="bm-ring" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 6l7 12h-6v8h-4v-8h-4z" fill="#57A430"/>
+        <path d="M8 34l6-11 3.5 6-3 5 7 4-2 3.5z" fill="#8CC63F"/>
+        <path d="M40 34l-6-11-3.5 6 3 5-7 4 2 3.5z" fill="#1B5E20"/>
+      </svg>
+      <span class="bm-top">GO GREEN JUNK FREE</span>
+      <span class="bm-sub">California's Greenest</span>
+    </a>
+    <ul>
+      <li><a href="#areas">Service Areas</a></li>
+      <li><a href="#quote">Contact Us</a></li>
+      <li><a href="#quote">Talk to Us</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </nav>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-in">
+    <p class="kicker">Welcome to Go Green</p>
+    <h1>Junk Removal &amp; Demolition<br>In <em>Los Angeles County</em></h1>
+    <a class="btn btn-primary" href="#quote">Get a Free Estimate</a>
+  </div>
+</header>
+
+<!-- OVERLAP CARDS -->
+<div class="wrap overlap">
+  <div class="overlap-grid">
+    <div class="help-card">
+      <div>
+        <h3>How Can We Help You?</h3>
+        <p>We clear out everything from a single mattress to a full hoarding cleanout — furniture, appliances, construction debris, hot tubs, yard waste and more.</p>
+        <p style="margin:0"><strong style="color:var(--leaf-dark);font-family:var(--display);font-size:1.15rem">Full load only $495</strong></p>
+      </div>
+      <ul class="checklist">
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>Full service junk removal</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>Free, no-pressure estimates</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>Up-front pricing, no surprises</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>Over 80% of every load recycled</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>Serving all of Los Angeles County</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>Same and next day appointments</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>Big job or small job crews</li>
+      </ul>
+    </div>
+    <div class="call-card">
+      <div class="call-icon"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1z"/></svg></div>
+      <a class="num" href="tel:+18553713550">(855) 371-3550</a>
+      <a class="num small" href="tel:+18182960861">(818) 296-0861</a>
+      <a class="num small" href="tel:+13234394058">(323) 439-4058</a>
+      <p>Call or text for a free quote</p>
+    </div>
+  </div>
+</div>
+
+<!-- QUOTE FORM + ABOUT -->
+<section id="quote">
+  <div class="wrap">
+    <div class="quote">
+      <div>
+        <p class="eyebrow">Your local Granada Hills crew</p>
+        <h2>Junk Removal Pros, Just A Call Away!</h2>
+        <p class="form-note">Request a free estimate</p>
+        <form onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Estimate requested';">
+          <input class="field" type="text" placeholder="Full name*" required>
+          <input class="field" type="tel" placeholder="Phone*" required>
+          <input class="field" type="email" placeholder="Email*" required>
+          <input class="field" type="text" placeholder="Pickup address*" required>
+          <textarea class="field" rows="3" placeholder="What do you need hauled away?"></textarea>
+          <label class="consent"><input type="checkbox"> I agree to receive texts and email from Go Green Junk Free at the contact details I've provided.</label>
+          <button class="btn btn-primary" style="width:100%" type="submit">Request free instant quote</button>
+        </form>
+      </div>
+      <div id="about">
+        <p class="eyebrow">Serving LA County since 2014</p>
+        <div class="slot" data-label="Team + Truck Photo" style="min-height:300px;margin-bottom:26px"></div>
+        <p>Go Green Junk Free is a junk removal and demolition company based in <strong>Granada Hills</strong>, serving all of Los Angeles County and the surrounding areas. Homeowners, property managers, real estate agents and business owners call us when they need something gone today.</p>
+        <p>Our crews take on any job, big or small — from pulling one mattress out of an apartment to clearing an entire house in a hoarding situation. Because we're a green conscience company, we don't handle hazardous waste.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DARK BAND -->
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <h2>Our Crews Handle Everything</h2>
+      <p>From garage cleanouts and house cleanouts to <a class="inline" href="#take">estate cleanouts</a> and commercial jobs for businesses mid-renovation or moving to a new space. With up-front pricing and responsible disposal, we make junk hauling the easy part of your day.</p>
+      <a class="btn btn-ghost-light" href="tel:+18553713550">Call us now</a>
+    </div>
+    <div class="slot" data-label="Cleanout Job Photo" style="min-height:360px"></div>
+  </div>
+</section>
+
+<!-- HELP / CALL TODAY -->
+<section>
+  <div class="wrap split">
+    <div>
+      <h2>We're Here To Help.<br>Call Us Today!</h2>
+      <p>Need a junk removal expert with transparent pricing? Whether you're clearing a rental between tenants, tackling a garage you've been avoiding, or getting rid of old furniture, we have an option that fits.</p>
+      <p>We also handle yard debris, construction debris, appliance pickup, hot tub and jacuzzi removal, carpet and flooring tear-out, and light demolition. Dirt, concrete and tile included.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a class="btn btn-primary" href="tel:+18553713550">Call us now</a>
+        <a class="btn btn-outline" href="#quote">Get a free estimate</a>
+      </div>
+    </div>
+    <div class="slot" data-label="Owner / Crew Portrait" style="min-height:400px"></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="band" id="process">
+  <div class="wrap center">
+    <h2>The Junk Removal Process</h2>
+    <p class="lead">Residential, commercial and event junk removal across Los Angeles County. Free estimates, up-front pricing, licensed and insured, locally owned, with same and next day appointments.</p>
+    <div class="process">
+      <div class="pcard"><span class="step-n">STEP 01</span><div class="rings"><i class="ring"></i><i class="ring"></i><i class="ring"></i></div>
+        <div class="picon"><svg viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 00-2 2v13a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2h-2V2h-2v2H9V2H7zm12 8v9H5v-9h14zm-8.2 7L8 14.2l1.2-1.2 1.6 1.6 3.6-3.6L15.6 12 10.8 17z"/></svg></div>
+        <h3>Book Your Appointment</h3><p>Call, text, or send the form and pick a window that works for you.</p></div>
+      <div class="pcard alt"><span class="step-n">STEP 02</span><div class="rings"><i class="ring"></i><i class="ring"></i><i class="ring"></i></div>
+        <div class="picon"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1z"/></svg></div>
+        <h3>We Call On Our Way</h3><p>You'll hear from the crew before we head out, so you're never left guessing.</p></div>
+      <div class="pcard"><span class="step-n">STEP 03</span><div class="rings"><i class="ring"></i><i class="ring"></i><i class="ring"></i></div>
+        <div class="picon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1.2 15l-4.3-4.3 1.7-1.7 2.6 2.6 6-6 1.7 1.7-7.7 7.7z"/></svg></div>
+        <h3>We Arrive Ready To Go</h3><p>The crew looks at the load and gives you a firm, no-cost quote on the spot.</p></div>
+      <div class="pcard alt"><span class="step-n">STEP 04</span><div class="rings"><i class="ring"></i><i class="ring"></i><i class="ring"></i></div>
+        <div class="picon"><svg viewBox="0 0 24 24"><path d="M3 6h11v9H3V6zm12 3h3.5l2.5 3v3h-6V9zM6.5 20a2 2 0 110-4 2 2 0 010 4zm11 0a2 2 0 110-4 2 2 0 010 4z"/></svg></div>
+        <h3>Say The Word, It's Gone</h3><p>Approve the price and we load it out — you don't lift a thing.</p></div>
+      <div class="pcard"><span class="step-n">STEP 05</span><div class="rings"><i class="ring"></i><i class="ring"></i><i class="ring"></i></div>
+        <div class="picon"><svg viewBox="0 0 24 24"><path d="M12 3L2 11h3v9h6v-6h2v6h6v-9h3L12 3z"/></svg></div>
+        <h3>We Leave It Clean</h3><p>We sweep up behind us so the space is ready to use the moment we pull off.</p></div>
+      <div class="pcard alt"><span class="step-n">STEP 06</span><div class="rings"><i class="ring"></i><i class="ring"></i><i class="ring"></i></div>
+        <div class="picon"><svg viewBox="0 0 24 24"><path d="M21 11.5L12.5 3H5a2 2 0 00-2 2v7.5L11.5 21a2 2 0 002.8 0l6.7-6.7a2 2 0 000-2.8zM7.5 9A1.5 1.5 0 119 7.5 1.5 1.5 0 017.5 9z"/></svg></div>
+        <h3>Settling Up Is Easy</h3><p>Pay by card or cash when the job's done. Visa, Mastercard, Amex and Discover.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="sec-mist">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat fill"><b>80%+</b><span>Of every load recycled</span></div>
+      <div class="stat"><b>10+</b><span>Years serving LA County</span></div>
+      <div class="stat fill"><b>$495</b><span>Full load, flat rate</span></div>
+      <div class="stat"><b>1,000+</b><span>Cleanouts completed</span></div>
+    </div>
+    <p class="center foot-note" style="margin-top:22px">Placeholder figures — swap in real numbers before launch.</p>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section>
+  <div class="wrap center">
+    <h2>Why Choose Go Green Junk Free?</h2>
+    <div class="why">
+      <div class="wcard"><div class="wicon"><svg viewBox="0 0 24 24"><path d="M3 6h11v9H3V6zm12 3h3.5l2.5 3v3h-6V9zM6.5 20a2 2 0 110-4 2 2 0 010 4zm11 0a2 2 0 110-4 2 2 0 010 4z"/></svg></div>
+        <h3>Fast Response &amp; Arrival</h3><p>We work around your schedule and get the job done efficiently.</p></div>
+      <div class="wcard"><div class="wicon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-1.2c-1.5-.3-2.6-1.3-2.7-2.8h1.9c.1.7.7 1.2 1.8 1.2s1.7-.4 1.7-1.1c0-.6-.4-.9-1.9-1.3-1.9-.4-3.3-1-3.3-2.7 0-1.4 1.1-2.4 2.5-2.7V5h2v1.4c1.4.3 2.4 1.2 2.5 2.6h-1.9c-.1-.7-.6-1.1-1.5-1.1s-1.5.4-1.5 1c0 .6.5.9 2 1.2 2 .5 3.2 1.1 3.2 2.8 0 1.5-1.1 2.5-2.8 2.8V17z"/></svg></div>
+        <h3>Up-Front Pricing</h3><p>You know the cost before we lift anything, including oversized items.</p></div>
+      <div class="wcard"><div class="wicon"><svg viewBox="0 0 24 24"><path d="M12 3l3 5h-2.5v6h-1V8H9l3-5zm-7.5 9.5l2.4 4.2 1.5-2.6-1.2-2.1 2.9-1.7-1-1.7-4.6 3.9zm15 0l-2.4 4.2-1.5-2.6 1.2-2.1-2.9-1.7 1-1.7 4.6 3.9zM7 19h10v2H7v-2z"/></svg></div>
+        <h3>Genuinely Green</h3><p>We donate or divert to reclamation centers instead of defaulting to landfill.</p></div>
+      <div class="wcard"><div class="wicon"><svg viewBox="0 0 24 24"><path d="M9 12a4 4 0 100-8 4 4 0 000 8zm7 0a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3.1-5 7-5s7 2 7 5v1H2v-1zm15.5-4.4c2.6.5 4.5 2.1 4.5 4.4v1h-4.2v-1c0-1.4-.5-2.6-1.4-3.6l1.1-.8z"/></svg></div>
+        <h3>Experienced Crews</h3><p>Trained haulers who treat your floors, walls and driveway with care.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GREEN PLEDGE (signature block) -->
+<section class="sec-mist">
+  <div class="wrap">
+    <div class="pledge">
+      <svg class="pledge-dial" viewBox="0 0 120 120" role="img" aria-label="Over 80 percent of each load recycled">
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#E1EADD" stroke-width="14"/>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#57A430" stroke-width="14" stroke-linecap="round"
+                stroke-dasharray="251 314" transform="rotate(-90 60 60)"/>
+        <text x="60" y="58" text-anchor="middle" font-family="Outfit,sans-serif" font-size="26" font-weight="700" fill="#12401C">80%</text>
+        <text x="60" y="76" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#5C6C5F">RECYCLED</text>
+      </svg>
+      <div>
+        <p class="eyebrow">The green conscience promise</p>
+        <h2>Most haulers drive straight to the dump. We don't.</h2>
+        <p>Over 80% of what we pick up gets donated or taken to reclamation centers. It's the whole reason the name says Go Green — and it costs you nothing extra.</p>
+      </div>
+      <p class="rule">Because we are a green conscience company, we do not remove hazardous waste.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="center">What Our Customers Say</h2>
+    <div class="rating">
+      <div class="word">EXCELLENT</div>
+      <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <p class="foot-note">Placeholder reviews — pull live Google &amp; Yelp feed at build.</p>
+    </div>
+    <div class="reviews">
+      <div class="review"><div class="rev-head"><span class="avatar">M</span><span><b>Review name</b><span>Google review</span></span></div>
+        <div class="stars">★★★★★</div><p>Placeholder review copy. Replace with a real verified Google review at build time.</p></div>
+      <div class="review"><div class="rev-head"><span class="avatar">J</span><span><b>Review name</b><span>Yelp review</span></span></div>
+        <div class="stars">★★★★★</div><p>Placeholder review copy. Replace with a real verified Yelp review at build time.</p></div>
+      <div class="review"><div class="rev-head"><span class="avatar">R</span><span><b>Review name</b><span>Google review</span></span></div>
+        <div class="stars">★★★★★</div><p>Placeholder review copy. Replace with a real verified Google review at build time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="take">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brandmark" href="#top" style="align-items:flex-start;padding:0">
+          <svg class="bm-ring" viewBox="0 0 48 48" style="width:52px;height:52px" aria-hidden="true">
+            <path d="M24 6l7 12h-6v8h-4v-8h-4z" fill="#57A430"/>
+            <path d="M8 34l6-11 3.5 6-3 5 7 4-2 3.5z" fill="#8CC63F"/>
+            <path d="M40 34l-6-11-3.5 6 3 5-7 4 2 3.5z" fill="#1B5E20"/>
+          </svg>
+          <span class="bm-top" style="font-size:1.2rem">GO GREEN JUNK FREE</span>
+          <span class="bm-sub">California's Greenest Junk Removal</span>
+        </a>
+        <p style="margin-top:18px">Granada Hills, CA<br>Serving all of Los Angeles County</p>
+        <p><a href="tel:+18553713550" style="font-family:var(--display);font-weight:700;color:var(--leaf-dark);text-decoration:none;font-size:1.2rem">(855) 371-3550</a></p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13 22v-9h3l.5-3.5H13V7.3c0-1 .3-1.7 1.7-1.7H17V2.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.9H7V13h3.3v9H13z"/></svg></a>
+          <a href="#" aria-label="Yelp"><svg viewBox="0 0 24 24"><path d="M11 3v9L5 9.5 5.8 6 11 3zm0 11l-4 5 2.6 2.4L11 17v-3zm2 0l1.6 3.6L18 20l1.4-3-6.4-3zm0-2l6-1.2.4-3.2-6.4 1.4V12z"/></svg></a>
+          <a href="#" aria-label="Google"><svg viewBox="0 0 24 24"><path d="M12 11v3h4.3c-.4 2-2.1 3.4-4.3 3.4a5.4 5.4 0 110-10.8c1.4 0 2.6.5 3.5 1.4l2.2-2.2A8.4 8.4 0 1012 20.4c4.8 0 8.1-3.4 8.1-8.2 0-.5 0-.9-.1-1.2H12z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>What We Take</h4>
+        <ul>
+          <li><a href="#quote">Furniture removal</a></li>
+          <li><a href="#quote">Hot tub &amp; jacuzzi removal</a></li>
+          <li><a href="#quote">Mattress removal</a></li>
+          <li><a href="#quote">Appliance removal</a></li>
+          <li><a href="#quote">Carpet &amp; flooring removal</a></li>
+          <li><a href="#quote">Yard waste removal</a></li>
+          <li><a href="#quote">Dirt, concrete &amp; tile</a></li>
+          <li><a href="#quote">Construction debris</a></li>
+          <li><a href="#quote">Shed &amp; fence removal</a></li>
+          <li><a href="#quote">Trash removal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#quote">Hoarding cleanouts</a></li>
+          <li><a href="#quote">Garage cleanouts</a></li>
+          <li><a href="#quote">Storage cleanouts</a></li>
+          <li><a href="#quote">Estate cleanouts</a></li>
+          <li><a href="#quote">Business cleanouts</a></li>
+          <li><a href="#quote">Office cleanouts</a></li>
+          <li><a href="#quote">Eviction cleanouts</a></li>
+          <li><a href="#quote">Property cleanouts</a></li>
+          <li><a href="#quote">Demolition</a></li>
+          <li><a href="#quote">Foreclosure cleanouts</a></li>
+        </ul>
+      </div>
+      <div id="areas">
+        <h4>Service Area</h4>
+        <div class="slot" data-label="Google Map Embed"></div>
+        <p class="foot-note" style="margin-top:16px">Granada Hills · San Fernando Valley · Santa Clarita · Glendale · Burbank · Pasadena · Downtown LA · South Bay · Long Beach</p>
+      </div>
+    </div>
+  </div>
+  <div class="footbar">
+    <div class="wrap">
+      <span>© 2026 Go Green Junk Free. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms &amp; Conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
